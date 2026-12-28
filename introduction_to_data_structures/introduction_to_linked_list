@@ -1,0 +1,32 @@
+List as an abstract data type
+
+Specifications of the list(A) 
+- static list
+- Store a given number of elements of a given data-type
+- write/modify element at particular position of the list 
+- read element at a position
+
+Array data structure in C is the implementation of the list with the specifications that we have mentioned here.
+
+Specification of the list(B)
+- empty list has size 0 
+- insert 
+- remove 
+- count 
+- read/modify 
+- able to specify datatype 
+
+We can implement this dynamic list using arrays with some more lines of code that would help us accomplish the specifications of the list we want, there could be several ways by which we could implement the above list but the data structure is not only about storing the data but also about it's efficiency. 
+If we implement the list with the required specifications using arrays - accessing any element using index is of constant time in asymptotic notation terms O(1), but inserting and removing elements is costly propertionate to the length of the array in asymptotic terms - O(n).
+
+The implementation of the above list(B) using arrays is not efficient in terms of memory as allocated space to the array might never be used.
+There is another data structure that is efficient in terms of memory for the implementation and that data structure is called linked list. 
+
+
+ 
+
+ 
+
+ 
+
+
