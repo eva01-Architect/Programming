@@ -1,0 +1,9 @@
+Data structures deals with the concepts of how data should be arranged, organization of data is crucial, for example - words in dictionary are arranged alphabetically so that search and retrival of meaning of a partcular word is faster and efficient.
+
+Different kinds of structures are needed to store different kinds of data, and computer deal with all kinds of data, the way we organise data is important - even though computers can execute alot of instructions it also typically deals with huge amounts of data therefore if proper logical structures are not used to store data that would cause our software systems to not be efficient. 
+
+A data structure is a way to store and organise data in a computer, so that it can be used efficiently. 
+
+Abstract data types(ADTs) - they define the data and operations but no implementation.
+
+
