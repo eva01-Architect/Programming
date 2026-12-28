@@ -1,0 +1,15 @@
+Programs/executables are permanently stored in the secondary storage(SSD,HDD) unless explicitly deleted by the user, these program are fetched into the main memory(RAM) and then the CPU executes the instructions of the program sequentially, sequentially till an instruction directs to branch to a new instruction.
+
+Primary storage/ main memory is volatile memory as soon as the power is cut off the data inside the primary memory is wiped off unlike Secondary storage. 
+
+Execution of instruction happen from the main memory and not directly from secondary storage because the primary memory is alot faster than the secondary storage and using secondary storage directly to fetch instruction by the CPU would be terriblly slow and inefficient.
+
+After execution of the program it is cleared from the primary memory. 
+
+CPU has to switch between programs, memory needs to be shared and all these switching and sharing are managed by a set of system programs called the Operating System.
+
+Learning C - 
+Character-set -> constants,variables,keyword -> syntax/rules -> instructions/statements -> program
+It is vital that you can prepare the computational logic to solve a problem apart from learning a language to instruct the computer. 
+
+   
